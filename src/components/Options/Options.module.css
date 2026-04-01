@@ -1,0 +1,39 @@
+.container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 16px;
+	padding: 16px 0;
+}
+
+.button {
+	display: inline-flex;
+	padding: 10px 14px;
+	border: none;
+	border-radius: 4px;
+	font-family: inherit;
+	font-size: 20px;
+	color: black;
+	cursor: pointer;
+	transition: background-color 0.3s ease;
+}
+
+.button:hover {
+	opacity: 0.8;
+}
+
+.good {
+	background-color: green;
+}
+
+.neutral {
+	background-color: orange;
+}
+
+.bad {
+	background-color: red;
+}
+
+.reset {
+	background-color: gray;
+}
